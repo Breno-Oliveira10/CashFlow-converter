@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>O Conversor de Moedas CashFlow</title>
+</head>
+<body>
+
+  <main>
+    <section class="converter-card">
+
+      <header>
+        <h1>CashFlow Converter</h1>
+      </header>
+
+      <form id="converter_form">
+
+        <label for="amount">Valor:</label>
+        <input type="number" id="amount" placeholder="R$ 0,00" step="0.01">
+
+        <!-- (Moeda de Origem) -->
+        <label for="currency_from">De:</label>
+        <select id="currency_from">
+          <option value="BRL">Real (BRL)</option>
+          <option value="USD">Dólar (USD)</option>
+          <option value="EUR">Euro (EUR)</option>
+          <option value="GBP">Libra (GBP)</option>
+          <option value="JPY">Iene (JPY)</option>
+          <option value="CAD">Dólar Canadense (CAD)</option>
+        </select>
+
+        <!-- (Moeda de Destino) -->
+        <label for="currency_to">Para:</label>
+        <select id="currency_to">
+          <option value="BRL">Real (BRL)</option>
+          <option value="USD">Dólar (USD)</option>
+          <option value="EUR">Euro (EUR)</option>
+          <option value="GBP">Libra (GBP)</option>
+          <option value="JPY">Iene (JPY)</option>
+          <option value="CAD">Dólar Canadense (CAD)</option>
+        </select>
+
+        <button type="submit" id="convert_btn">Converter Agora</button>
+      </form>
+
+      <div id="result_container">
+        <!-- O JavaScript vai preencher aqui -->
+      </div>
+
+    </section>
+  </main>
+  
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ddd;
+  color: #333;
+}
+
+.converter-card {
+  max-width: 335px;
+  width: 90%;
+  background: #fff;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+header p {
+  margin-bottom: 5px;
+  color: #555;
+  text-align: center;
+}
+
+#converter_form {
+  padding: 0.3rem;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+form label {
+  font-weight: bold;
+  display: block;
+  margin-top: 12px;
+  align-self: start;
+}
+
+form input, select {
+  width: 100%;
+  margin: 0.3rem 0;
+  padding: 0.4rem;
+  border-radius: 0.6rem;
+  outline: none;
+  border: 1px solid #ccc;
+}
+
+#convert_btn {
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.4rem;
+  background: #4b4be7;
+  font-size: 1rem;
+  color: #fff;
+  margin: 0.5rem 0;
+  cursor: pointer;
+}
+
+#convert_btn:hover {
+  background-color: #020252e3;
+  transition: background-color 0.5s ease-in-out;
+} 
+
+#convert_btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.result {
+  text-align: center;
+  color: #008000;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.error-message {
+  padding: 12px;
+  background: #afeeee;
+  border-left: 4px solid #ff0000;
+  border-radius: 6px;
+  color: #a10000;
+} 
+
